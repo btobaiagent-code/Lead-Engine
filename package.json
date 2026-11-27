@@ -1,0 +1,17 @@
+{
+  "name": "tandem-leads",
+  "version": "1.0.0",
+  "description": "React prospecting views for Tandem Leads",
+  "scripts": {
+    "build:ui": "esbuild ui/leads.jsx --bundle --format=esm --jsx=automatic --minify --define:process.env.NODE_ENV='\"production\"' --legal-comments=eof --outfile=app/static/react-leads.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "private": true
+}
